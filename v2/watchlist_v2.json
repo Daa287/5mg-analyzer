@@ -1,5 +1,5 @@
 {
-  "generated_ts": "2026-12-08 20:20:06",
+  "generated_ts": "2026-12-09 20:20:06",
   "hinweis": "5MG v2 TESTVERSION - kein Nachbau der Original-Formel, keine Kauf-/Verkaufssignale.",
   "signals": [
     {
@@ -8,12 +8,12 @@
       "engine": "Basis-Signal",
       "final_quality": 67.15,
       "tier": "B",
-      "market_pulse_status": "läuft dagegen",
+      "market_pulse_status": "bestätigt sich",
       "gate_status": "abgelehnt",
       "gate_passed": false,
       "gate_readiness": null,
       "gate_zone": null,
-      "gate_grund_code": "market_pulse_nicht_bestaetigt"
+      "gate_grund_code": "hard_gate_h4_h1_gegen_bias"
     },
     {
       "pair": "AUD/CHF",
@@ -35,11 +35,11 @@
       "final_quality": 57.59,
       "tier": "C",
       "market_pulse_status": "bestätigt sich",
-      "gate_status": "abgelehnt",
-      "gate_passed": false,
-      "gate_readiness": null,
-      "gate_zone": null,
-      "gate_grund_code": "hard_gate_h4_h1_gegen_bias"
+      "gate_status": "bestaetigt",
+      "gate_passed": true,
+      "gate_readiness": 3,
+      "gate_zone": "setup_möglich",
+      "gate_grund_code": null
     }
   ]
 }
